@@ -257,7 +257,7 @@ export default function Navbar() {
           {/* Desktop CTA — Let's Talk */}
           <div id="desktop-cta" style={{ justifySelf: "end" }}>
             <Link
-              href="https://wa.me/919798692684"
+              href="https://wa.me/919798692684?text=Hi%20GEO%20Wind%20Turbine%2C%20I%27d%20like%20to%20discuss%20a%20wind%20energy%20project."
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center rounded-full bg-[#26352B] transition-all duration-300 hover:bg-[#3D5244] hover:shadow-[0_8px_28px_rgba(38,53,43,0.22)]"
@@ -407,7 +407,7 @@ export default function Navbar() {
                 transition={{ delay: VISIBLE_NAV_LINKS.length * 0.06 + 0.1, duration: 0.3 }}
               >
                 <Link
-                  href="https://wa.me/919798692684"
+                  href="https://wa.me/919798692684?text=Hi%20GEO%20Wind%20Turbine%2C%20I%27d%20like%20to%20discuss%20a%20wind%20energy%20project."
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => closeMenu()}
