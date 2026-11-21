@@ -139,7 +139,7 @@ export default function TechHero() {
             maxWidth:   "620px",
           }}
         >
-          GEO's helical-blade VAWT technology captures wind from any direction,
+          GEO&apos;s helical-blade VAWT technology captures wind from any direction,
           operates at low wind speeds, and integrates into built environments
           where conventional turbines cannot.
         </motion.p>

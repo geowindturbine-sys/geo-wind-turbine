@@ -134,7 +134,7 @@ export default function TechVAWT() {
               margin:     "1rem auto 0",
             }}
           >
-            GEO's vertical-axis design solves the deployment constraints that
+            GEO&apos;s vertical-axis design solves the deployment constraints that
             limit conventional horizontal-axis turbines in built and
             mixed-use environments.
           </p>
