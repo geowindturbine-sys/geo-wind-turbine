@@ -119,7 +119,7 @@ export default function TechProducts() {
           viewport={{ once: true, amount: 0.1 }}
           style={{
             display:             "grid",
-            gridTemplateColumns: "repeat(auto-fill, minmax(340px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 340px), 1fr))",
             gap:                 "clamp(1.25rem, 2.5vw, 2rem)",
           }}
         >
