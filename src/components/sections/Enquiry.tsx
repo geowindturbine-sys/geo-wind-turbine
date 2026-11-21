@@ -318,6 +318,7 @@ export default function Enquiry() {
   const [form, setForm]           = useState<EnquiryForm>(INITIAL_FORM);
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading]     = useState(false);
+  const [error, setError]         = useState<string | null>(null);
 
   function handleChange(
     e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
@@ -328,10 +329,26 @@ export default function Enquiry() {
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
     setLoading(true);
-    console.log("[Enquiry] Form submitted:", form);
-    await new Promise((r) => setTimeout(r, 900));
-    setLoading(false);
-    setSubmitted(true);
+    setError(null);
+    try {
+      const res = await fetch("/api/enquiry", {
+        method:  "POST",
+        headers: { "Content-Type": "application/json" },
+        body:    JSON.stringify(form),
+      });
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        throw new Error(
+          (data as { error?: string }).error ||
+          "Something went wrong. Please try again or call us directly."
+        );
+      }
+      setSubmitted(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Unexpected error. Please try again.");
+    } finally {
+      setLoading(false);
+    }
   }
 
   const motionProps = shouldReduceMotion
@@ -525,9 +542,9 @@ export default function Enquiry() {
               }}
             >
               {[
-                { icon: Phone, text: "⚠️ +91 00000 00000" },
-                { icon: Mail,  text: "⚠️ contact@geowindturbine.com" },
-                { icon: MapPin,text: "⚠️ India" },
+                { icon: Phone, text: "+91 97986 92684" },
+                { icon: Mail,  text: "contact@geowindturbine.com" },
+                { icon: MapPin,text: "India" },
               ].map(({ icon: Icon, text }) => (
                 <div key={text} style={{ display: "flex", alignItems: "center", gap: "0.6rem" }}>
                   <Icon size={15} style={{ color: "rgba(167,201,87,0.6)", flexShrink: 0 }} />
@@ -716,6 +733,25 @@ export default function Enquiry() {
                       </>
                     )}
                   </button>
+
+                  {/* Error message */}
+                  {error && (
+                    <p
+                      role="alert"
+                      style={{
+                        marginTop:    "0.75rem",
+                        padding:      "0.65rem 1rem",
+                        borderRadius: "0.5rem",
+                        background:   "#fef2f2",
+                        border:       "1px solid #fca5a5",
+                        color:        "#b91c1c",
+                        fontSize:     "clamp(0.78rem, 0.9vw, 0.85rem)",
+                        lineHeight:   "1.5",
+                      }}
+                    >
+                      {error}
+                    </p>
+                  )}
                 </motion.form>
               )}
             </AnimatePresence>

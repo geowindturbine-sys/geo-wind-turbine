@@ -19,7 +19,7 @@ import Link from "next/link";
 import type { LucideIcon } from "lucide-react";
 import { useState } from "react";
 import { Wind, Linkedin, Twitter, Youtube, Mail, Phone, MapPin } from "lucide-react";
-import { NAV_LINKS } from "@/lib/data";
+import { VISIBLE_NAV_LINKS } from "@/lib/data";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 
@@ -231,7 +231,7 @@ export default function Footer() {
           <div>
             <span style={colHeadStyle}>Navigation</span>
             <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.55rem" }}>
-              {NAV_LINKS.map((link) => (
+              {VISIBLE_NAV_LINKS.map((link) => (
                 <FooterLink key={link.label} href={link.href} label={link.label} />
               ))}
             </ul>
@@ -262,9 +262,9 @@ export default function Footer() {
             <span style={colHeadStyle}>Contact</span>
             <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.75rem" }}>
               {[
-                { icon: Phone, text: "⚠️ +91 00000 00000" },
-                { icon: Mail,  text: "⚠️ contact@geowindturbine.com" },
-                { icon: MapPin,text: "⚠️ India" },
+                { icon: Phone, text: "+91 97986 92684" },
+                { icon: Mail,  text: "contact@geowindturbine.com" },
+                { icon: MapPin,text: "India" },
               ].map(({ icon: Icon, text }) => (
                 <li key={text} style={{ display: "flex", alignItems: "flex-start", gap: "0.5rem" }}>
                   <Icon size={14} style={{ color: "rgba(167,201,87,0.6)", marginTop: "0.15rem", flexShrink: 0 }} />
