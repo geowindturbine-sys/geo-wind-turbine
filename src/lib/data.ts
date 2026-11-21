@@ -69,6 +69,27 @@ export const NAV_LINKS: NavLink[] = [
   { label: "Contact",     href: "/contact"      },
 ];
 
+/**
+ * ─── Temporary visibility controls ──────────────────────────────────────────
+ * We currently do not have confirmed real-world installations to showcase,
+ * so the Projects nav item and homepage section are hidden site-wide.
+ *
+ * This is a VISIBILITY toggle only — NAV_LINKS above and the Projects section
+ * component/data are left completely intact. Flip either constant back to
+ * `true` to restore the corresponding UI with no further rebuild needed.
+ */
+export const SHOW_PROJECTS_NAV = false;
+export const SHOW_PROJECTS_SECTION = false;
+
+/**
+ * Nav links filtered for display. Navbar and Footer should import this
+ * (not NAV_LINKS directly) so Projects visibility stays in sync everywhere
+ * it is rendered, while NAV_LINKS itself keeps the full, unmodified list.
+ */
+export const VISIBLE_NAV_LINKS: NavLink[] = SHOW_PROJECTS_NAV
+  ? NAV_LINKS
+  : NAV_LINKS.filter((link) => link.label !== "Projects");
+
 // ─── Hero ─────────────────────────────────────────────────────────────────────
 
 /**

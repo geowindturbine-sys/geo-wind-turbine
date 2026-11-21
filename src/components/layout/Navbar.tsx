@@ -19,7 +19,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, Menu, X, Wind, ChevronRight } from "lucide-react";
 import { motion, AnimatePresence, type Variants } from "framer-motion";
-import { NAV_LINKS } from "@/lib/data";
+import { VISIBLE_NAV_LINKS } from "@/lib/data";
 import type Lenis from "lenis";
 
 // ── Announcement bar content ──────────────────────────────────────────────────
@@ -204,7 +204,7 @@ export default function Navbar() {
 
           {/* Desktop nav links */}
           <ul id="desktop-nav-links" className="items-center" role="list" style={{ gap: "22px", justifyContent: "center", justifySelf: "center" }}>
-            {NAV_LINKS.map((link) => (
+            {VISIBLE_NAV_LINKS.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
@@ -356,7 +356,7 @@ export default function Navbar() {
               {/* Nav links */}
               <nav aria-label="Mobile navigation">
                 <ul className="flex flex-col" role="list">
-                  {NAV_LINKS.map((link, index) => (
+                  {VISIBLE_NAV_LINKS.map((link, index) => (
                     <motion.li
                       key={link.href}
                       custom={index}
@@ -403,7 +403,7 @@ export default function Navbar() {
                 style={{ paddingTop: "32px" }}
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: NAV_LINKS.length * 0.06 + 0.1, duration: 0.3 }}
+                transition={{ delay: VISIBLE_NAV_LINKS.length * 0.06 + 0.1, duration: 0.3 }}
               >
                 <Link
                   href="/#enquiry"

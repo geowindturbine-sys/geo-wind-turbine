@@ -27,6 +27,7 @@ import { Hero }         from "@/components/sections/Hero";
 import { Benefits }     from "@/components/sections/Benefits";
 import { Products }     from "@/components/sections/Products";
 import { Projects }     from "@/components/sections/Projects";
+import { SHOW_PROJECTS_SECTION } from "@/lib/data";
 import { Testimonials } from "@/components/sections/Testimonials";
 
 // ─── New section components (default exports) ─────────────────────────────────
@@ -51,7 +52,7 @@ export default function HomePage() {
       <ProjectSolutions />
       <Industries />
       <Products />
-      <Projects />
+      {SHOW_PROJECTS_SECTION && <Projects />}
       <Process />
       <WhyUs />
       <Testimonials />

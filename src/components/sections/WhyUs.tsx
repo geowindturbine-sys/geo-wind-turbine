@@ -1,48 +1,51 @@
 "use client";
 
 /**
- * WhyUs.tsx — Why Work With GEO section
+ * WhyUs.tsx — Why GEO Wind Turbine: A Partner You Can Build On
  *
- * Design: Warm Ivory background, 4 large credibility cards in a 2×2 grid,
- * each with an oversized icon badge and bold supporting text.
+ * Design: Soft sage-green (#E8EEE2) section background, four white industrial
+ * feature cards in a 4-col desktop / 2-col tablet / 1-col mobile grid.
+ * Two-column editorial header on desktop.
  */
 
 import { motion, useReducedMotion } from "framer-motion";
 import {
-  Cog,
+  Settings,
   Layers,
-  Shield,
+  ShieldCheck,
   Headphones,
   HelpCircle,
   type LucideIcon,
 } from "lucide-react";
 import { WHY_US_ITEMS } from "@/lib/data";
 
-// ── Tokens ────────────────────────────────────────────────────────────────────
-
-const IVORY  = "#FAF9F2";
-const FOREST = "#26352B";
-const CITRUS = "#A7C957";
-const YELLOW = "#E8EF83";
-const OLIVE  = "#344B38";
-const MUTED  = "#5A6B5C";
-const BORDER = "#DFE5D9";
+// ── Design tokens ─────────────────────────────────────────────────────────────
+const SAGE_BG    = "#E8EEE2";   // section background — clearly distinct from cream Process
+const FOREST     = "#26352B";   // primary text / heading line 1
+const LIME_DARK  = "#5F8A2E";   // heading accent / icon color
+const LIME       = "#A7C957";   // eyebrow rule / accent
+const SAGE_MID   = "#69756A";   // eyebrow text
+const MUTED      = "#5A6B5C";   // body / description
+const CARD_BG    = "#FFFFFF";
+const CARD_BORDER = "#C8D9B8";  // subtle sage-green card border
+const ICON_BG    = "#E0EBC8";   // light lime icon container
 
 const ICON_MAP: Record<string, LucideIcon> = {
-  cog:        Cog,
+  cog:        Settings,
   layers:     Layers,
-  shield:     Shield,
+  shield:     ShieldCheck,
   headphones: Headphones,
 };
 
-const ICON_TINTS = [
-  { bg: `${CITRUS}1A`, color: "#5F8A2E" },
-  { bg: `${YELLOW}33`, color: "#7A8A28" },
-  { bg: `${CITRUS}1A`, color: "#5F8A2E" },
-  { bg: `${YELLOW}33`, color: "#7A8A28" },
-];
-
 // ── Animations ────────────────────────────────────────────────────────────────
+const headerReveal = {
+  hidden:  { opacity: 0, y: 24 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] as [number, number, number, number] },
+  },
+};
 
 const gridReveal = {
   hidden:  { opacity: 0 },
@@ -57,117 +60,218 @@ const cardAnim = (i: number) => ({
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] as [number, number, number, number], delay: i * 0.09 },
+    transition: {
+      duration: 0.65,
+      ease: [0.22, 1, 0.36, 1] as [number, number, number, number],
+      delay: i * 0.09,
+    },
   },
 });
 
 // ── Component ─────────────────────────────────────────────────────────────────
-
 export default function WhyUs() {
-  const shouldReduceMotion = useReducedMotion();
+  const reduce   = useReducedMotion();
   const viewport = { once: true, margin: "0px 0px -60px 0px" };
 
   return (
     <section
       id="why-us"
       aria-labelledby="whyus-heading"
-      className="overflow-hidden py-20 sm:py-28 lg:py-36"
-      style={{ background: IVORY }}
+      style={{ background: SAGE_BG, overflowX: "hidden" }}
+      className="py-20 sm:py-28 lg:py-36"
     >
-      <div className="mx-auto max-w-[1440px] px-6 sm:px-10 lg:px-16">
-
-        {/* ── Header ───────────────────────────────────────────────────────── */}
-        <motion.div
-          initial={shouldReduceMotion ? undefined : { opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={viewport}
-          transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] as [number, number, number, number] }}
-          className="mx-auto max-w-[600px] text-center"
+      <div
+          className="mx-auto w-full max-w-[1440px]"
+          style={{
+            paddingLeft:  "clamp(1.5rem, 5vw, 4rem)",
+            paddingRight: "clamp(1.5rem, 5vw, 4rem)",
+          }}
         >
-          <div className="mb-6 inline-flex items-center gap-3">
-            <span className="h-px w-10" style={{ background: CITRUS }} />
+
+        {/* ══ Header — centered, matching homepage section pattern ══════════ */}
+        <div className="mb-16 flex flex-col items-center text-center sm:mb-20">
+
+          {/* Eyebrow */}
+          <motion.div
+            variants={reduce ? undefined : headerReveal}
+            initial={reduce ? undefined : "hidden"}
+            whileInView="visible"
+            viewport={viewport}
+            className="mb-6 inline-flex items-center gap-3"
+          >
+            <span className="h-px w-10" style={{ background: LIME }} />
             <span
-              className="text-[clamp(0.65rem,0.8vw,0.75rem)] font-bold uppercase tracking-[0.22em]"
-              style={{ color: "#69756A" }}
+              className="font-bold uppercase"
+              style={{
+                color: MUTED,
+                fontSize: "clamp(0.65rem, 0.8vw, 0.75rem)",
+                letterSpacing: "0.22em",
+              }}
             >
               Why GEO Wind Turbine
             </span>
-            <span className="h-px w-10" style={{ background: CITRUS }} />
-          </div>
+            <span className="h-px w-10" style={{ background: LIME }} />
+          </motion.div>
 
-          <h2
+          {/* Heading */}
+          <motion.h2
             id="whyus-heading"
-            className="font-display text-[clamp(2.3rem,4.2vw,3.6rem)] font-extrabold leading-[1.06] tracking-[-0.055em]"
-            style={{ color: FOREST }}
+            variants={reduce ? undefined : headerReveal}
+            initial={reduce ? undefined : "hidden"}
+            whileInView="visible"
+            viewport={viewport}
+            className="font-extrabold leading-[1.07]"
+            style={{
+              color: FOREST,
+              fontSize: "clamp(2.3rem, 4.2vw, 3.5rem)",
+              letterSpacing: "-0.055em",
+              maxWidth: "520px",
+            }}
           >
             A Partner You Can{" "}
-            <span style={{ color: "#5F8A2E" }}>Build On</span>
-          </h2>
+            <span style={{ color: LIME_DARK }}>Build On.</span>
+          </motion.h2>
 
-          <p
-            className="mt-5 text-[clamp(0.95rem,1.2vw,1.1rem)] leading-[1.85]"
-            style={{ color: MUTED }}
+          {/* Description */}
+          <motion.p
+            variants={reduce ? undefined : headerReveal}
+            initial={reduce ? undefined : "hidden"}
+            whileInView="visible"
+            viewport={viewport}
+            className="mt-5 leading-[1.85]"
+            style={{
+              color: MUTED,
+              fontSize: "clamp(0.95rem, 1.2vw, 1.1rem)",
+              maxWidth: "480px",
+            }}
           >
             Beyond the product — we bring engineering depth, project management
             discipline and ongoing support that wind energy projects demand.
-          </p>
-        </motion.div>
+          </motion.p>
 
-        {/* ── Cards ────────────────────────────────────────────────────────── */}
+        </div>
+
+        {/* ══ Four industrial feature cards ════════════════════════════════ */}
         <motion.div
-          variants={shouldReduceMotion ? undefined : gridReveal}
+          variants={reduce ? undefined : gridReveal}
           initial="hidden"
           whileInView="visible"
           viewport={viewport}
-          className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"
+          className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"
         >
           {WHY_US_ITEMS.map((item, i) => {
             const Icon = ICON_MAP[item.icon] ?? HelpCircle;
-            const tint = ICON_TINTS[i % ICON_TINTS.length];
 
             return (
               <motion.div
                 key={item.title}
-                variants={shouldReduceMotion ? undefined : cardAnim(i)}
-                className="
-                  group relative flex flex-col overflow-hidden
-                  rounded-2xl border p-7 sm:p-8 lg:p-9
-                  transition-all duration-300
-                  hover:-translate-y-1.5
-                  hover:shadow-[0_20px_52px_rgba(38,53,43,0.1)]
-                "
-                style={{ background: "#FFFFFF", borderColor: BORDER }}
+                variants={reduce ? undefined : cardAnim(i)}
+                className="group relative flex flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5"
+                style={{
+                  background: CARD_BG,
+                  border: `1px solid ${CARD_BORDER}`,
+                  borderRadius: 20,
+                  padding: "2rem",
+                  boxShadow: "0 2px 12px rgba(38,53,43,0.06)",
+                }}
+                onMouseEnter={(e) => {
+                  (e.currentTarget as HTMLDivElement).style.boxShadow =
+                    "0 16px 48px rgba(38,53,43,0.12)";
+                  (e.currentTarget as HTMLDivElement).style.borderColor = LIME;
+                }}
+                onMouseLeave={(e) => {
+                  (e.currentTarget as HTMLDivElement).style.boxShadow =
+                    "0 2px 12px rgba(38,53,43,0.06)";
+                  (e.currentTarget as HTMLDivElement).style.borderColor = CARD_BORDER;
+                }}
               >
-                {/* Top hover accent */}
+                {/* Top hover accent line */}
                 <span
                   aria-hidden="true"
                   className="absolute left-0 top-0 h-[3px] w-full origin-left scale-x-0 transition-transform duration-500 group-hover:scale-x-100"
-                  style={{ background: `linear-gradient(90deg, ${CITRUS}, transparent)` }}
+                  style={{
+                    background: `linear-gradient(90deg, ${LIME}, transparent)`,
+                    borderRadius: "20px 20px 0 0",
+                  }}
                 />
 
-                {/* Icon badge */}
+                {/* Icon container */}
                 <div
-                  className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl"
-                  style={{ background: tint.bg }}
+                  className="mb-6 flex items-center justify-center transition-colors duration-300 group-hover:bg-[#c8dfa0]"
+                  style={{
+                    width: 64,
+                    height: 64,
+                    borderRadius: 14,
+                    background: ICON_BG,
+                    flexShrink: 0,
+                  }}
                 >
-                  <Icon size={28} style={{ color: tint.color }} strokeWidth={1.75} aria-hidden="true" />
+                  <Icon
+                    size={26}
+                    strokeWidth={1.75}
+                    style={{ color: FOREST }}
+                    aria-hidden="true"
+                  />
                 </div>
+
+                {/* Card number — industrial detail */}
+                <span
+                  style={{
+                    position: "absolute",
+                    top: "1.5rem",
+                    right: "1.5rem",
+                    fontSize: "0.6rem",
+                    fontWeight: 700,
+                    letterSpacing: "0.1em",
+                    color: CARD_BORDER,
+                    fontFamily: "var(--font-manrope,'Manrope',system-ui,sans-serif)",
+                  }}
+                >
+                  {String(i + 1).padStart(2, "0")}
+                </span>
 
                 {/* Title */}
                 <h3
-                  className="font-display text-[clamp(1rem,1.3vw,1.2rem)] font-bold leading-snug tracking-tight"
-                  style={{ color: FOREST }}
+                  className="mb-3"
+                  style={{
+                    fontFamily: "var(--font-manrope,'Manrope',system-ui,sans-serif)",
+                    fontSize: "clamp(0.95rem,1.15vw,1.1rem)",
+                    fontWeight: 700,
+                    color: FOREST,
+                    lineHeight: 1.3,
+                    letterSpacing: "-0.02em",
+                  }}
                 >
                   {item.title}
                 </h3>
 
                 {/* Description */}
                 <p
-                  className="mt-3 flex-1 text-[clamp(0.82rem,1vw,0.95rem)] leading-[1.85]"
-                  style={{ color: MUTED }}
+                  className="flex-1"
+                  style={{
+                    fontFamily: "var(--font-dmsans,'DM Sans',system-ui,sans-serif)",
+                    fontSize: "clamp(0.82rem,0.95vw,0.9rem)",
+                    lineHeight: 1.85,
+                    color: MUTED,
+                    margin: 0,
+                  }}
                 >
                   {item.description}
                 </p>
+
+                {/* Bottom lime accent line */}
+                <span
+                  aria-hidden="true"
+                  style={{
+                    display: "block",
+                    marginTop: "1.5rem",
+                    height: 2,
+                    width: 32,
+                    borderRadius: 2,
+                    background: LIME,
+                    opacity: 0.5,
+                  }}
+                />
               </motion.div>
             );
           })}

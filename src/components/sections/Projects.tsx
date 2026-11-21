@@ -172,7 +172,7 @@ export function Projects() {
                   className="mt-auto pt-5 text-[clamp(0.6rem,0.72vw,0.68rem)] leading-snug"
                   style={{ color: "#B4BAB2" }}
                 >
-                  ⚠️ Illustrative — project details to be confirmed with client.
+                  Illustrative — project details to be confirmed with client.
                 </p>
               </div>
             </motion.article>
