@@ -54,7 +54,6 @@ export async function POST(req: NextRequest) {
     "phoneNumber",
     "industry",
     "projectType",
-    "estimatedRequirement",
   ];
   const missing = required.filter((k) => !body[k]?.trim());
   if (missing.length > 0) {
