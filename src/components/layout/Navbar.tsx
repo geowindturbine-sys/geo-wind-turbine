@@ -257,8 +257,9 @@ export default function Navbar() {
           {/* Desktop CTA — Let's Talk */}
           <div id="desktop-cta" style={{ justifySelf: "end" }}>
             <Link
-              href="/#enquiry"
-              onClick={(e) => handleAnchorClick(e, "/#enquiry")}
+              href="https://wa.me/919798692684"
+              target="_blank"
+              rel="noopener noreferrer"
               className="group inline-flex items-center rounded-full bg-[#26352B] transition-all duration-300 hover:bg-[#3D5244] hover:shadow-[0_8px_28px_rgba(38,53,43,0.22)]"
               style={{
                 gap: "12px",
@@ -406,11 +407,10 @@ export default function Navbar() {
                 transition={{ delay: VISIBLE_NAV_LINKS.length * 0.06 + 0.1, duration: 0.3 }}
               >
                 <Link
-                  href="/#enquiry"
-                  onClick={(e) => {
-                    handleAnchorClick(e, "/#enquiry");
-                    closeMenu();
-                  }}
+                  href="https://wa.me/919798692684"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => closeMenu()}
                   tabIndex={menuOpen ? 0 : -1}
                   className="
                     flex items-center justify-between
