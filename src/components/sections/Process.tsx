@@ -121,42 +121,62 @@ export default function Process() {
     >
       <div className="mx-auto max-w-[1360px] px-6 sm:px-10 lg:px-16">
 
-        {/* ══ Header ══════════════════════════════════════════════════════ */}
-        <motion.div
-          initial={reduce ? undefined : { opacity:0, y:24 }}
-          whileInView={{ opacity:1, y:0 }}
-          viewport={vp}
-          transition={{ duration:0.8, ease:[0.22,1,0.36,1] as [number,number,number,number] }}
-          className="mb-6 sm:mb-8 md:mb-12 lg:mb-24 grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-16 lg:gap-24 items-center"
-        >
-          <div>
-            <div className="mb-4 inline-flex items-center gap-3">
-              <span style={{ width:28, height:1.5, background:LIME, display:"inline-block" }} />
-              <span style={{ fontSize:"0.62rem", fontWeight:800, letterSpacing:"0.22em",
-                textTransform:"uppercase", color:LIME_DARK,
-                fontFamily:"var(--font-manrope,'Manrope',system-ui,sans-serif)" }}>
-                Our Process
-              </span>
-              <span style={{ width:28, height:1.5, background:LIME, display:"inline-block" }} />
-            </div>
-            <h2 id="process-heading" style={{ fontFamily:"var(--font-manrope,'Manrope',system-ui,sans-serif)",
-              fontWeight:800, lineHeight:1.1, letterSpacing:"-0.04em" }}>
-              <span style={{ display:"block", fontSize:"clamp(1.7rem,2.5vw,2.5rem)", color:FOREST }}>
-                From First Conversation
-              </span>
-              <span style={{ display:"block", fontSize:"clamp(1.7rem,2.5vw,2.5rem)", color:LIME_DARK }}>
-                To Long-Term Support.
-              </span>
-            </h2>
-          </div>
-          <div>
-            <p style={{ fontFamily:"var(--font-dmsans,'DM Sans',system-ui,sans-serif)",
-              fontSize:"clamp(0.95rem,1.1vw,1.05rem)", lineHeight:1.8, color:SAGE }}>
-              A structured approach to bringing your wind energy project from initial
-              consultation through engineering, installation, commissioning and ongoing support.
-            </p>
-          </div>
-        </motion.div>
+        {/* ══ Header — centered, matching WhyUs / Projects pattern ══════════ */}
+        <div className="mb-16 flex flex-col items-center text-center sm:mb-20">
+
+          {/* Eyebrow */}
+          <motion.div
+            initial={reduce ? undefined : { opacity:0, y:24 }}
+            whileInView={{ opacity:1, y:0 }}
+            viewport={vp}
+            transition={{ duration:0.8, ease:[0.22,1,0.36,1] as [number,number,number,number] }}
+            className="mb-6 inline-flex items-center gap-3"
+          >
+            <span style={{ height:1, width:40, background:LIME, display:"inline-block" }} />
+            <span style={{
+              fontFamily:"var(--font-manrope,'Manrope',system-ui,sans-serif)",
+              fontWeight:700, letterSpacing:"0.22em", textTransform:"uppercase",
+              color:SAGE, fontSize:"clamp(0.65rem,0.8vw,0.75rem)",
+            }}>
+              Our Process
+            </span>
+            <span style={{ height:1, width:40, background:LIME, display:"inline-block" }} />
+          </motion.div>
+
+          {/* Heading */}
+          <motion.h2
+            id="process-heading"
+            initial={reduce ? undefined : { opacity:0, y:24 }}
+            whileInView={{ opacity:1, y:0 }}
+            viewport={vp}
+            transition={{ duration:0.8, ease:[0.22,1,0.36,1] as [number,number,number,number], delay:0.05 }}
+            style={{
+              fontFamily:"var(--font-manrope,'Manrope',system-ui,sans-serif)",
+              fontWeight:800, lineHeight:1.07, letterSpacing:"-0.055em",
+              color:FOREST, fontSize:"clamp(2.3rem,4.2vw,3.5rem)",
+              maxWidth:560,
+            }}
+          >
+            From First Conversation{" "}
+            <span style={{ color:LIME_DARK }}>To Long-Term Support.</span>
+          </motion.h2>
+
+          {/* Sub-copy */}
+          <motion.p
+            initial={reduce ? undefined : { opacity:0, y:16 }}
+            whileInView={{ opacity:1, y:0 }}
+            viewport={vp}
+            transition={{ duration:0.7, ease:[0.22,1,0.36,1] as [number,number,number,number], delay:0.12 }}
+            style={{
+              fontFamily:"var(--font-dmsans,'DM Sans',system-ui,sans-serif)",
+              fontSize:"clamp(0.95rem,1.1vw,1.05rem)", lineHeight:1.8,
+              color:SAGE, maxWidth:520, marginTop:"1.25rem",
+            }}
+          >
+            A structured approach to bringing your wind energy project from initial
+            consultation through engineering, installation, commissioning and ongoing support.
+          </motion.p>
+        </div>
 
         {/* ══ DESKTOP zigzag (1024px+) ════════════════════════════════════ */}
         {layout === "desktop" && (
