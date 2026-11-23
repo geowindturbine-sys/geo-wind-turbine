@@ -8,11 +8,11 @@ import AboutCTA from "./_components/AboutCTA";
 export const metadata: Metadata = {
   title: "About Us | GEO Wind Turbine",
   description:
-    "Learn about GEO Wind Turbine — an Indian manufacturer of vertical-axis wind turbines delivering full-scope wind energy projects for industrial, commercial, and infrastructure sites.",
+    "Learn about GEO Wind Turbine — a global manufacturer of vertical-axis wind turbines delivering full-scope wind energy projects for industrial, commercial, and infrastructure sites.",
   openGraph: {
     title: "About GEO Wind Turbine",
     description:
-      "Purpose-built VAWT technology, end-to-end project delivery, and long-term operational support — made in India.",
+      "Purpose-built VAWT technology, end-to-end project delivery, and long-term operational support.",
     type: "website",
   },
 };

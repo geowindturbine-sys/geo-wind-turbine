@@ -28,7 +28,7 @@ const VP = { once: true, margin: "0px 0px -60px 0px" };
 const STAT_ITEMS = [
   { label: "VAWT Technology",   sub: "Vertical-axis design" },
   { label: "Full-Scope Delivery", sub: "Assessment to commissioning" },
-  { label: "Made in India",     sub: "Engineered for local conditions" },
+  { label: "Globally Engineered", sub: "Built for diverse conditions worldwide" },
 ];
 
 export default function AboutHero() {
@@ -133,7 +133,7 @@ export default function AboutHero() {
             }}
           >
             Vertical-Axis Wind Energy,{" "}
-            <span style={{ color: LIME }}>Built for India</span>
+            <span style={{ color: LIME }}>Built for the World</span>
           </motion.h1>
 
           {/* Sub-heading */}

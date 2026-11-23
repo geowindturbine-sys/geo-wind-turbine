@@ -17,7 +17,7 @@ const HIGHLIGHTS = [
   { icon: <Wind size={17} className="text-[#5F8A2E]" strokeWidth={2.2} />, label: "360° Wind Capture", detail: "Helical rotor harvests wind from every direction — no yaw mechanism needed." },
   { icon: <Leaf size={17} className="text-[#5F8A2E]" strokeWidth={2.2} />, label: "2 m/s Cut-In Speed", detail: "Generates power in calm urban environments where bladed turbines stall." },
   { icon: <Volume2 size={17} className="text-[#5F8A2E]" strokeWidth={2.2} />, label: "Silent Operation", detail: "No gear-train, no blade whoosh — whisper-quiet at any wind speed." },
-  { icon: <Settings2 size={17} className="text-[#5F8A2E]" strokeWidth={2.2} />, label: "Engineered Precision", detail: "Every component machined to aerospace-grade tolerances in our Indian facility." },
+  { icon: <Settings2 size={17} className="text-[#5F8A2E]" strokeWidth={2.2} />, label: "Engineered Precision", detail: "Every component machined to aerospace-grade tolerances in our precision manufacturing facility." },
   { icon: <Layers size={17} className="text-[#5F8A2E]" strokeWidth={2.2} />, label: "50 W – 1.2 kW Range", detail: "Modular product line scales from residential to industrial installations." },
 ];
 
@@ -97,7 +97,7 @@ export default function Introduction() {
               <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-[0.06]" style={{ backgroundImage: "radial-gradient(circle, #fff 1px, transparent 1px)", backgroundSize: "22px 22px" }} />
               <div className="absolute bottom-6 left-6 right-6">
                 <span className="block text-[10px] font-bold uppercase tracking-[0.22em] text-white/60">Precision Engineering</span>
-                <span className="mt-1 block font-display text-xl font-extrabold tracking-tight text-white sm:text-2xl">Machined in India</span>
+                <span className="mt-1 block font-display text-xl font-extrabold tracking-tight text-white sm:text-2xl">Precision Machined</span>
               </div>
               <div className="absolute right-5 top-5 flex items-center gap-1.5 rounded-full px-3 py-1.5" style={{ background: "rgba(38,53,43,0.70)", backdropFilter: "blur(8px)" }}>
                 <span className="h-1.5 w-1.5 rounded-full" style={{ background: CITRUS }} />

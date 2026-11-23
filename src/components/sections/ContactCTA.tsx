@@ -314,7 +314,7 @@ export function ContactCTA() {
               © {new Date().getFullYear()} GEO Wind Turbine Pvt. Ltd.
             </p>
             <p className="text-xs font-semibold uppercase tracking-widest text-[var(--color-text-secondary)]">
-              Clean Energy · Made in India
+              Clean Energy · Global Delivery
             </p>
           </div>
 

@@ -544,7 +544,7 @@ export default function Enquiry() {
               {[
                 { icon: Phone, text: "+91 97986 92684" },
                 { icon: Mail,  text: "contact@geowindturbine.com" },
-                { icon: MapPin,text: "India" },
+                { icon: MapPin,text: "Global" },
               ].map(({ icon: Icon, text }) => (
                 <div key={text} style={{ display: "flex", alignItems: "center", gap: "0.6rem" }}>
                   <Icon size={15} style={{ color: "rgba(167,201,87,0.6)", flexShrink: 0 }} />

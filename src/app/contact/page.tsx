@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "Start your wind energy project. Submit an enquiry and our engineers will reach out within 2 working days to discuss your site, feasibility, and next steps.",
   openGraph: {
     title:       "Contact GEO Wind Turbine",
-    description: "Submit a project enquiry. Free feasibility discussion. Turnkey wind energy delivery across India.",
+    description: "Submit a project enquiry. Free feasibility discussion. Turnkey wind energy delivery worldwide.",
     type:        "website",
   },
 };

@@ -24,7 +24,7 @@ const SAGE_MID = "#69756A";
 const PILLARS = [
   { label: "VAWT Design",          sub: "Vertical-axis architecture" },
   { label: "Helical Blade Geometry", sub: "Omnidirectional wind capture" },
-  { label: "Made in India",         sub: "Engineered for local conditions" },
+  { label: "Globally Engineered",   sub: "Built for diverse conditions worldwide" },
 ];
 
 export default function TechHero() {

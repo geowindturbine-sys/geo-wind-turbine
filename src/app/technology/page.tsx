@@ -8,7 +8,7 @@ import TechCTA from "./_components/TechCTA";
 export const metadata: Metadata = {
   title: "Technology | GEO Wind Turbine",
   description:
-    "Explore GEO Wind Turbine's vertical-axis wind turbine technology — helical blade design, omnidirectional wind capture, and three turbine configurations engineered for Indian conditions.",
+    "Explore GEO Wind Turbine's vertical-axis wind turbine technology — helical blade design, omnidirectional wind capture, and three turbine configurations engineered for global conditions.",
   openGraph: {
     title: "GEO Wind Turbine Technology",
     description:

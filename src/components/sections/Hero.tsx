@@ -210,7 +210,7 @@ export function Hero() {
                 className="font-bold uppercase tracking-[0.22em] text-[#69756A]"
                 style={{ fontSize: "11px" }}
               >
-                Indian Wind Energy Engineering
+                Advanced Wind Energy Engineering
               </span>
             </motion.div>
 
@@ -432,7 +432,7 @@ export function Hero() {
             />
           </motion.div>
 
-          {/* "Engineered in India" badge — top-left */}
+          {/* "Globally Engineered" badge — top-left */}
           <motion.div
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
@@ -450,7 +450,7 @@ export function Hero() {
           >
             <span className="h-2 w-2 rounded-full bg-[#8BAE49]" />
             <span className="font-bold uppercase tracking-[0.15em] text-[#26352B]" style={{ fontSize: "10px" }}>
-              Engineered in India
+              Globally Engineered
             </span>
           </motion.div>
 

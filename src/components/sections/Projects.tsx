@@ -78,7 +78,7 @@ export function Projects() {
               style={{ color: FOREST }}
             >
               Projects Installed{" "}
-              <span style={{ color: "#5F8A2E" }}>Across India</span>
+              <span style={{ color: "#5F8A2E" }}>Across the Globe</span>
             </h2>
 
             <p

@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     "helical wind turbine",
     "urban wind energy",
     "industrial wind turbine",
-    "renewable energy India",
+    "global renewable energy",
     "small wind turbine",
     "GEO Wind Turbine",
   ],

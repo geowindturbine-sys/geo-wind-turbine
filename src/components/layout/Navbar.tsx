@@ -23,7 +23,7 @@ import { VISIBLE_NAV_LINKS } from "@/lib/data";
 import type Lenis from "lenis";
 
 // ── Announcement bar content ──────────────────────────────────────────────────
-const ANNOUNCEMENT = "🇮🇳  Made in India · Now serving 15+ states across the country";
+const ANNOUNCEMENT = "Now delivering clean energy projects worldwide";
 
 // ── Animation variants ────────────────────────────────────────────────────────
 const EASE_CURVE: [number, number, number, number] = [0.22, 1, 0.36, 1];

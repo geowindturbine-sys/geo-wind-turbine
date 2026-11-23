@@ -216,7 +216,7 @@ export default function Footer() {
               }}
             >
               Premium vertical-axis wind turbines for the built environment.
-              Made in India.
+              Globally Engineered.
             </p>
 
             {/* Social links */}
@@ -264,7 +264,7 @@ export default function Footer() {
               {[
                 { icon: Phone, text: "+91 97986 92684" },
                 { icon: Mail,  text: "contact@geowindturbine.com" },
-                { icon: MapPin,text: "India" },
+                { icon: MapPin,text: "Global" },
               ].map(({ icon: Icon, text }) => (
                 <li key={text} style={{ display: "flex", alignItems: "flex-start", gap: "0.5rem" }}>
                   <Icon size={14} style={{ color: "rgba(167,201,87,0.6)", marginTop: "0.15rem", flexShrink: 0 }} />
@@ -307,7 +307,7 @@ export default function Footer() {
               padding:       "0.3rem 0.75rem",
             }}
           >
-            🇮🇳 Made in India
+            Globally Engineered
           </span>
 
           <div style={{ display: "flex", gap: "1.5rem" }}>

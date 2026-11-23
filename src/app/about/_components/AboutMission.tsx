@@ -198,8 +198,8 @@ export default function AboutMission() {
                 body: "Unlike horizontal-axis turbines that require yaw adjustment, GEO VAWTs capture wind from any horizontal direction — making them practical on sites with variable or turbulent wind patterns.",
               },
               {
-                label: "Built for India",
-                body: "Our turbines are engineered and assembled in India, with product configurations matched to the range of wind regimes, structural conditions, and project scales encountered across the country.",
+                label: "Global Reach",
+                body: "Our turbines are engineered and assembled to the highest precision standards, with product configurations matched to the full range of wind regimes, structural conditions, and project scales encountered worldwide.",
               },
               {
                 label: "Turnkey Project Delivery",
