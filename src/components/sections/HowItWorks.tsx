@@ -647,7 +647,7 @@ export default function HowItWorks() {
 
             {/* Right: stat pills */}
             <div
-              style={{ display: "flex", flexShrink: 1, flexWrap: "wrap", justifyContent: "flex-end", gap: "0.75rem", minWidth: 0 }}
+              style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", flexShrink: 1, gap: "0.75rem", minWidth: 0 }}
             >
               {[
                 { label: "Cut-in speed", value: "2 m/s" },
