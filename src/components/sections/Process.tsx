@@ -116,8 +116,8 @@ export default function Process() {
     <section
       id="process"
       aria-labelledby="process-heading"
-      style={{ background:CREAM, overflowX:"hidden" }}
-      className="py-14 sm:py-20 lg:py-32"
+      style={{ background:CREAM, overflowX:"hidden", paddingTop:"clamp(4rem, 7vw, 6rem)", paddingBottom:"clamp(3.5rem, 6vw, 5rem)" }}
+      className="overflow-x-hidden"
     >
       <div className="mx-auto max-w-[1360px] px-6 sm:px-10 lg:px-16">
 

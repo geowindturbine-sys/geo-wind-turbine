@@ -77,8 +77,8 @@ export default function WhyUs() {
     <section
       id="why-us"
       aria-labelledby="whyus-heading"
-      style={{ background: SAGE_BG, overflowX: "hidden" }}
-      className="py-20 sm:py-28 lg:py-36"
+      style={{ background: SAGE_BG, overflowX: "hidden", paddingTop:"clamp(4rem, 7vw, 6rem)", paddingBottom:"clamp(3.5rem, 6vw, 5rem)" }}
+      className="overflow-x-hidden"
     >
       <div
           className="mx-auto w-full max-w-[1440px]"
