@@ -241,8 +241,8 @@ export default function HowItWorks() {
     <section
       id="how-it-works"
       aria-labelledby="hiw-heading"
-      className="overflow-hidden py-20 sm:py-28 lg:py-36"
-      style={{ background: SAGE_BG, paddingBottom: "clamp(2.5rem, 4vw, 3.5rem)" }}
+      className="overflow-hidden"
+      style={{ background: SAGE_BG, paddingTop: "clamp(4rem, 7vw, 6rem)", paddingBottom: "clamp(2.5rem, 4vw, 3.5rem)" }}
     >
       <div
         className="mx-auto max-w-[1440px]"
@@ -647,7 +647,7 @@ export default function HowItWorks() {
 
             {/* Right: stat pills */}
             <div
-              style={{ display: "flex", flexShrink: 0, flexWrap: "wrap", justifyContent: "flex-end", gap: "0.75rem" }}
+              style={{ display: "flex", flexShrink: 1, flexWrap: "wrap", justifyContent: "flex-end", gap: "0.75rem", minWidth: 0 }}
             >
               {[
                 { label: "Cut-in speed", value: "2 m/s" },
