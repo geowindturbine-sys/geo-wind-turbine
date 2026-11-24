@@ -102,6 +102,7 @@ export default function ResourcesFAQ() {
     visible: { opacity: 1, y: 0  },
   };
 
+
   return (
     <section
       style={{
@@ -109,6 +110,106 @@ export default function ResourcesFAQ() {
         padding:         `clamp(4rem, 10vw, 7rem) clamp(1.25rem, 5vw, 3rem)`,
       }}
     >
+      {/* FAQPage structured data for Google rich results */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type":    "FAQPage",
+            "mainEntity": [
+              {
+                "@type":          "Question",
+                "name":           "What type of wind turbine does GEO use?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "GEO Wind Turbine produces vertical-axis wind turbines (VAWTs) with a helical blade geometry. Unlike the three-blade horizontal-axis turbines commonly associated with wind farms, our design rotates around a vertical shaft, capturing wind from any direction without yaw adjustment."
+                }
+              },
+              {
+                "@type":          "Question",
+                "name":           "What wind speed is required to generate power?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "Our turbines are engineered to begin generating at low wind speeds — the GW-50 and GW-250 models have a cut-in speed of 2 m/s. This makes them viable in locations and built environments where conventional turbines would not operate effectively."
+                }
+              },
+              {
+                "@type":          "Question",
+                "name":           "How much noise do the turbines produce?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "The helical blade design significantly reduces aerodynamic noise compared with conventional turbines. Our units are suitable for deployment in occupied and urban environments. Specific acoustic performance data is available upon request for site planning purposes."
+                }
+              },
+              {
+                "@type":          "Question",
+                "name":           "What sites are suitable for a GEO installation?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "Our turbines are designed for rooftops, industrial campuses, perimeter fencing lines, and open ground. A site assessment determines wind resource adequacy, structural suitability, and grid connection options. We work across manufacturing, commercial, hospitality, and institutional sectors."
+                }
+              },
+              {
+                "@type":          "Question",
+                "name":           "Do you handle the entire project, or just the turbine supply?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "We offer complete project delivery — from initial consultation and site assessment through engineering, civil works, electrical integration, installation, and commissioning. We also provide ongoing maintenance and monitoring. Clients can engage us for the full scope or for specific services."
+                }
+              },
+              {
+                "@type":          "Question",
+                "name":           "What approvals or permits are typically required?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "Requirements vary by location, building type, and installation size. Our engineering and planning phase includes regulatory pre-screening, and we support clients through the documentation required for local authority and utility approvals."
+                }
+              },
+              {
+                "@type":          "Question",
+                "name":           "What is the typical project timeline from enquiry to commissioning?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "Project timelines depend on site complexity, approval processes, and civil works requirements. We provide indicative schedules during the site assessment phase once scope is confirmed."
+                }
+              },
+              {
+                "@type":          "Question",
+                "name":           "Can the system connect to the grid or operate off-grid?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "Both configurations are supported. Grid-tie installations feed surplus generation into the network, while off-grid or hybrid systems can be paired with battery storage for energy resilience. The appropriate configuration is determined during the engineering phase."
+                }
+              },
+              {
+                "@type":          "Question",
+                "name":           "What maintenance does a GEO turbine require?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "The ground-level generator placement simplifies access and reduces maintenance complexity compared with nacelle-mounted designs. We offer scheduled inspection programmes and remote monitoring, with our technical team available for responsive support."
+                }
+              },
+              {
+                "@type":          "Question",
+                "name":           "What monitoring options are available?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "Our installations can be equipped with remote monitoring systems that provide real-time generation data and performance alerts. Monitoring options are discussed during the project scoping phase."
+                }
+              },
+              {
+                "@type":          "Question",
+                "name":           "How do I begin a project enquiry?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text":  "Complete the enquiry form on this page with your project details — site location, estimated energy requirement, and industry sector. Our team will review your submission and contact you to arrange an initial consultation."
+                }
+              }
+            ]
+          })
+        }}
+      />
       <div style={{ maxWidth: "1440px", margin: "0 auto" }}>
         {/* header */}
         <motion.div

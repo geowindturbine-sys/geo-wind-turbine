@@ -34,6 +34,7 @@ const fontVars = {
 // ─── Default metadata ─────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://geowindturbine.com"),
   title: {
     default:  "GEO Wind Turbine — Vertical-Axis Wind Turbines for the Built Environment",
     template: "%s | GEO Wind Turbine",
