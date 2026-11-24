@@ -150,4 +150,246 @@ To request a site assessment or discuss a potential project, use the project enq
       },
     ],
   },
+
+  // ─── Article 3 ────────────────────────────────────────────────────────────────
+  {
+    slug:     "wind-turbine-planning-permission-commercial-site",
+    title:    "Wind Turbine Planning Permission: What Commercial Sites Need to Know",
+    excerpt:  "Planning requirements for commercial wind turbines are changing. This guide covers permitted development rights, what triggers a full application, and how to move a project through the consent process efficiently.",
+    category: "Planning",
+    readTime: "7 min read",
+    author:   "GEO Wind Turbine Engineering Team",
+    metaDescription: "Wind turbine planning permission for commercial sites explained — permitted development thresholds, what triggers a full application, and how to manage the consent process.",
+    sections: [
+      {
+        heading: "Planning requirements are not uniform",
+        body: `Planning requirements for commercial wind turbines vary by jurisdiction, installation type, and turbine scale. In England, the government has consulted on a new permitted development right for small non-domestic wind turbines that would allow a single turbine up to 30 metres tip height to be installed on non-domestic land without a full planning application, subject to conditions. This would apply to commercial and industrial sites including farms, factories, and logistics facilities.
+
+Where a proposed installation does not qualify for permitted development — because of its height, the number of turbines, its proximity to neighbouring properties, or the specific zone in which the site sits — a full planning application to the local planning authority will be required. The same applies in jurisdictions where no permitted development right exists for commercial turbines.
+
+Understanding which route applies to a given site early in the project saves time and cost. Our engineering team carries out regulatory pre-screening as part of every site assessment.`,
+      },
+      {
+        heading: "What triggers a full planning application",
+        body: `A full planning application is likely required when any of the following conditions apply:
+
+The turbine exceeds the tip height limit set by the relevant permitted development right. In England's proposed framework, that threshold is 30 metres. Many industrial and logistics campus installations remain within this limit, but larger turbines or installations on constrained sites may not.
+
+More than one turbine is proposed at the site. Permitted development rights typically cover a single installation; additional turbines require a formal application.
+
+The site is within a designated area — a National Landscape, a World Heritage Site, or a site with specific planning constraints noted in the local development plan.
+
+The installation is building-mounted rather than ground-mounted. Building-mounted turbines are assessed differently and are subject to their own conditions regarding protrusion above the existing roofline and noise impact.
+
+Proximity to neighbouring dwellings: proposed development rights specify that turbines must be set back a minimum distance from the nearest dwelling. This threshold varies by jurisdiction and turbine scale.`,
+      },
+      {
+        heading: "What the planning process involves",
+        body: `For projects requiring a full planning application, the process typically involves a pre-application enquiry to the local planning authority, followed by the formal submission. Supporting documents commonly required include a design and access statement, a noise assessment, a visual impact assessment, and an ecological survey where relevant.
+
+Noise assessments for commercial wind turbines are conducted against background noise levels measured at the nearest noise-sensitive receptor — typically a neighbouring dwelling. The relevant methodology in England follows the ETSU-R-97 framework. Turbine manufacturers can provide third-party acoustic data to support the assessment.
+
+Planning timelines for small commercial turbines vary by local authority. Where pre-application engagement identifies no major objections, a determination can be expected within eight to thirteen weeks of a valid submission. Complex or contested applications take longer.
+
+Grid connection consent from the distribution network operator is a parallel process to planning and should be initiated early. The two are independent but must both be in place before construction begins.`,
+      },
+      {
+        heading: "Visual and community considerations",
+        body: `Turbine height and visual impact are common grounds for objection. Helical vertical-axis turbines have a smaller visual footprint than three-blade horizontal-axis turbines of equivalent generating capacity — they are compact in plan, do not require a yaw mechanism that rotates the head, and have no blade tip sweeping a large arc visible from distance.
+
+For urban fringe and industrial park locations, visual impact assessments typically compare the proposed installation against the existing site context — industrial structures, roof plant, flue stacks, and signage are common reference points. A turbine that is proportionate in scale to the existing built fabric of the site is easier to defend at planning than one that is visually dominant.
+
+Community engagement before submission is good practice on larger installations. For single-turbine installations on enclosed industrial campuses with no public access, this is usually not required.`,
+      },
+      {
+        heading: "How GEO Wind Turbine supports the planning process",
+        body: `Our site assessment process includes regulatory pre-screening — reviewing the relevant planning policy, identifying whether a permitted development route is available, and flagging the most likely material considerations if a full application is needed. This gives clients a clear picture of the consent pathway before engineering design is advanced.
+
+We work alongside clients and their planning consultants through the documentation required for local authority and utility approvals. For sites where the planning route is straightforward, we can produce the technical input required for a planning submission as part of the project engineering phase.
+
+If your site requires a full planning application or if you are unsure which consent route applies, the best starting point is a site assessment. Use the enquiry form on the Contact page to begin.`,
+      },
+    ],
+  },
+
+  // ─── Article 4 ────────────────────────────────────────────────────────────────
+  {
+    slug:     "wind-turbine-roi-payback-period-commercial",
+    title:    "Wind Turbine ROI and Payback Period: A Realistic Guide for Commercial Sites",
+    excerpt:  "What does the financial case for a commercial wind turbine actually look like? This guide sets out the key variables, how to frame the numbers honestly, and what site conditions are needed for a viable return.",
+    category: "Financial",
+    readTime: "8 min read",
+    author:   "GEO Wind Turbine Engineering Team",
+    metaDescription: "Commercial wind turbine ROI and payback period explained honestly — the key variables, how wind resource and energy price drive the numbers, and what a bankable business case requires.",
+    sections: [
+      {
+        heading: "Why headline payback figures mislead",
+        body: `Published payback period figures for small commercial wind turbines vary widely — from under seven years to beyond twenty — and the variation is almost entirely explained by site wind resource and local electricity prices rather than by the turbine itself. A turbine on a well-exposed industrial campus in a high-wind coastal region, with a commercial electricity tariff above £0.20/kWh, produces a substantially different financial case from the same turbine installed on a sheltered urban rooftop in a low-electricity-cost region.
+
+Accurate ROI modelling starts with an honest wind resource assessment for the specific installation point, not a regional average or a manufacturer's headline capacity factor. Wind speeds vary significantly over short distances — a rooftop parapet can halve the useful wind resource compared to a free-standing location ten metres away on the same campus.
+
+The correct framing is not "what is the payback period for a commercial wind turbine" but "what is the payback period for this turbine at this location, displacing electricity at this site's actual consumption profile and tariff."`,
+      },
+      {
+        heading: "The core ROI calculation",
+        body: `The simple payback period calculation is straightforward:
+
+Simple payback (years) = Total installed cost ÷ Annual net benefit
+
+Annual net benefit = (Annual energy yield in kWh × electricity cost per kWh) − annual operating costs
+
+The critical inputs are annual energy yield, electricity price, and total installed cost — and each has significant uncertainty if not assessed rigorously.
+
+Annual energy yield depends on the capacity factor at the installation point. For small commercial turbines in suitable locations, capacity factors of 15–25% are realistic. At 20%, a 50 kW turbine generates approximately 87,600 kWh per year. At a commercial electricity rate of £0.22/kWh, that represents approximately £19,270 in annual avoided cost — before operating expenses.
+
+Operating costs for VAWTs are typically lower than for horizontal-axis turbines of equivalent size, partly because the generator is located at ground level rather than in an elevated nacelle. Annual O&M budgets for small commercial VAWTs are commonly estimated in the range of 1–2% of installed capital cost.`,
+      },
+      {
+        heading: "What drives a viable return",
+        body: `Three factors have the greatest influence on whether a commercial wind turbine project produces a bankable return:
+
+Wind resource quality. Projects at sites with a mean annual wind speed below 4 m/s at hub height are difficult to justify financially regardless of electricity price. Sites with average speeds of 5 m/s or above — exposed industrial campuses, perimeter fence lines on open ground, coastal industrial estates — produce materially better yield figures.
+
+Electricity price. Commercial and industrial electricity consumers face higher per-unit costs than residential users, and in many markets commercial tariffs are rising faster than retail rates. High-consumption sites with significant day-time load — manufacturing, cold storage, logistics sorting facilities — benefit most from on-site generation because they can consume the output directly rather than exporting at a lower feed-in rate.
+
+Installed cost. Total installed cost per kilowatt varies by turbine scale and site complexity. Foundations, electrical connection, and civil works are significant cost components. Projects that can share civil works with existing site infrastructure — using existing cable routes, structural connections, or transformer capacity — reduce the installed cost and improve payback.`,
+      },
+      {
+        heading: "Grid connection and export revenue",
+        body: `Grid-connected installations can sell surplus generation that is not consumed on-site. Export tariff rates vary by country and change over time; they are typically lower than the retail import rate. The financial case for a commercial wind turbine is usually stronger when site consumption is well matched to the generation profile — that is, when the facility operates during daylight hours and in conditions when the turbine is generating.
+
+Off-grid and hybrid configurations — pairing a turbine with battery storage — can improve the match between generation and consumption, particularly for sites with significant evening or overnight load. The economics of hybrid systems depend on battery storage costs, which have been falling.
+
+Where available, government incentives, capital grants, or green tariff mechanisms can materially improve project economics. These vary by jurisdiction and change with policy. Our site assessment process reviews applicable incentive frameworks during the financial modelling phase.`,
+      },
+      {
+        heading: "What GEO's site assessment provides",
+        body: `The site assessment we conduct prior to any project produces an indicative energy yield model and financial case built from site-specific wind data, the client's current electricity tariff and consumption profile, and an estimated installed cost for the relevant turbine model and site configuration. This is not a generic illustration — it is a project-specific model that provides the basis for a business case to internal stakeholders or funders.
+
+We do not produce financial projections designed to make an unviable project appear viable. If the site wind resource is insufficient, we will say so in the assessment report and explain why. If a different installation location on the same site would produce a materially better yield, we will identify it.
+
+To request a site assessment, use the enquiry form on the Contact page.`,
+      },
+    ],
+  },
+
+  // ─── Article 5 ────────────────────────────────────────────────────────────────
+  {
+    slug:     "vawt-maintenance-guide-commercial",
+    title:    "VAWT Maintenance Guide: What Commercial Operators Need to Know",
+    excerpt:  "Vertical-axis wind turbines have fewer moving parts and simpler access requirements than conventional turbines — but they still need a structured maintenance programme. This guide covers what that looks like in practice.",
+    category: "Maintenance",
+    readTime: "6 min read",
+    author:   "GEO Wind Turbine Engineering Team",
+    metaDescription: "VAWT maintenance guide for commercial operators — what scheduled inspections cover, how ground-level access simplifies servicing, and what remote monitoring provides.",
+    sections: [
+      {
+        heading: "Why VAWT maintenance differs from HAWT maintenance",
+        body: `Horizontal-axis wind turbines locate the generator, gearbox, and principal mechanical components in a nacelle at the top of the tower — typically 30 to 100 metres above ground on commercial machines. Inspection and service work at nacelle height requires either rope access technicians, a hydraulic work platform, or the turbine's own service lift. This access requirement adds time and cost to every maintenance visit and constrains the frequency with which routine inspections can realistically be completed.
+
+Vertical-axis wind turbines, by contrast, place the generator and primary drive components at or near ground level. The blades and rotor assembly are the elevated components, but these are structurally simpler than a HAWT nacelle and do not require access to a rotating head or yaw system. Routine inspection, lubrication, and component replacement can be completed by a facilities team member with appropriate training without specialist access equipment.
+
+This structural difference means VAWT maintenance programmes are typically less expensive per visit, can be completed more frequently, and are more compatible with an in-house facilities maintenance schedule.`,
+      },
+      {
+        heading: "Scheduled inspection programme",
+        body: `A structured maintenance schedule for a commercial VAWT typically covers the following intervals:
+
+Annual inspection: a full mechanical and electrical inspection covering blade condition (surface integrity, any evidence of erosion, impact damage, or fatigue cracking at attachment points), rotor assembly (fastener torque, bearing condition, any evidence of imbalance), generator condition (winding insulation resistance, bearing temperature under load, cooling system where applicable), control system (firmware, fault log review, sensor calibration), electrical connections (torque checks, insulation condition, surge protection devices), and structural connections at the base and mounting points.
+
+Six-monthly check: a visual inspection of blade surfaces and rotor, a review of the monitoring system alert log, and a check of electrical connections at the inverter and grid interface.
+
+After extreme weather events: an inspection following any storm or wind event that exceeded the turbine's standard operating range. For roof-mounted installations, this includes checking the integrity of the structural attachment to the building.
+
+The specific intervals and scope should follow the manufacturer's maintenance manual for the installed turbine model.`,
+      },
+      {
+        heading: "Lubrication and consumables",
+        body: `Bearing lubrication is the most frequent consumable maintenance task on a VAWT. Main shaft bearings and generator bearings have defined re-greasing intervals set by the manufacturer, typically expressed in operating hours or calendar months — whichever comes first. Using the specified grease type is important; incompatible lubricants can damage bearing seals and reduce service life.
+
+For turbines operating in coastal, dusty, or chemically aggressive environments, more frequent inspections of blade surface condition and electrical enclosure seals are appropriate. Salt-laden air accelerates corrosion on electrical connectors and cabinet seals; a suitable protective coating and correct IP-rated enclosures are specified at installation, but periodic inspection confirms ongoing integrity.
+
+Replacement blade sets, generator bearings, and control system components should be identified during project commissioning so that lead times are understood before components are needed.`,
+      },
+      {
+        heading: "Remote monitoring and fault detection",
+        body: `Remote monitoring systems fitted to commercial VAWT installations provide real-time generation data, operational status, and performance alerts without requiring a site visit. A well-configured monitoring system will alert the operator when output falls below expected levels for the prevailing wind speed — an early indicator of a blade imbalance, a bearing developing increased friction, or a grid connection issue.
+
+Performance data from monitoring systems also enables comparison against the energy yield model produced at commissioning. A turbine generating 15% below its modelled output for a sustained period warrants investigation; a turbine matching or exceeding its model indicates the installation is performing as designed.
+
+Monitoring data should be retained and reviewed at each annual inspection visit. A technician arriving with twelve months of performance data is better positioned to identify developing faults than one working from a visual inspection alone.`,
+      },
+      {
+        heading: "What GEO Wind Turbine's maintenance service covers",
+        body: `GEO Wind Turbine offers scheduled maintenance programmes for installed turbines, covering the annual and six-monthly inspection schedule described above. Our technical team carries out inspections to a documented checklist, produces a written condition report after each visit, and flags any items requiring remedial action with a recommended timeline and cost estimate.
+
+For clients who prefer to manage routine maintenance in-house, we provide commissioning training for facilities teams, covering the inspection checklist, lubricant specifications, monitoring system operation, and the conditions under which to call for specialist support.
+
+Remote monitoring is included as standard on all GEO Wind Turbine installations. Alert notifications go to the designated site contact; our technical team receives a copy of all performance alerts and will follow up where data indicates a developing issue.
+
+To discuss a maintenance programme for an existing or planned installation, use the enquiry form on the Contact page.`,
+      },
+    ],
+  },
+
+  // ─── Article 6 ────────────────────────────────────────────────────────────────
+  {
+    slug:     "is-my-site-suitable-for-a-wind-turbine",
+    title:    "Is My Site Suitable for a Wind Turbine? A Practical Assessment Guide",
+    excerpt:  "Not every commercial site is a good candidate for a wind turbine installation. This guide walks through the five questions that determine whether a site is worth assessing in detail — and what the assessment involves.",
+    category: "Applications",
+    readTime: "7 min read",
+    author:   "GEO Wind Turbine Engineering Team",
+    metaDescription: "Is your commercial site suitable for a wind turbine? This practical guide covers the five factors that determine viability — wind resource, structure, planning, grid, and energy profile.",
+    sections: [
+      {
+        heading: "Most sites can be assessed quickly",
+        body: `The question of whether a site is suitable for a commercial wind turbine installation is often treated as more complicated than it needs to be at the initial stage. Five factors determine whether a site is worth pursuing to a full assessment: wind resource, structural suitability, planning context, grid connection, and energy consumption profile. A preliminary review of these factors — using publicly available data and a site visit — takes a few hours and gives a clear indication of whether detailed engineering work is warranted.
+
+This guide sets out what each factor involves, what makes a site a good candidate, and what disqualifies a site early. It is intended for facilities managers, sustainability leads, and operations directors assessing commercial, industrial, and logistics sites.`,
+      },
+      {
+        heading: "Wind resource: the first filter",
+        body: `Wind speed is the primary determinant of energy yield, and energy yield is the primary determinant of financial viability. A site with a mean annual wind speed below 4 m/s at the proposed hub height is unlikely to produce a viable return under any reasonable electricity price assumption. A site with 5 m/s or above is worth assessing in detail.
+
+Publicly available wind resource data — from national met office datasets and open-access wind mapping tools — provides a regional baseline. This baseline must then be adjusted for site-specific factors: topographic exposure (is the site on elevated open ground, or in a valley between structures?), surrounding obstructions (how far away are adjacent buildings, trees, or other wind shadows, and how tall are they?), and the effect of the site's own buildings on local wind flow.
+
+Rooftop wind resource is typically lower than free-standing ground-level resource at the same location because rooftop turbulence reduces the effective wind speed and increases fatigue loading on the turbine. Ground-level installations on open areas of an industrial campus — perimeter fence lines, unused hardstanding at the site boundary — often produce better yield figures than rooftop positions on the same site.`,
+      },
+      {
+        heading: "Structural suitability",
+        body: `For rooftop installations, the existing structure must be capable of accepting the additional loads introduced by the turbine — both static (dead load from the turbine and mounting frame) and dynamic (thrust loads from wind pressure on the rotor and tower). These loads need to be assessed by a structural engineer against the building's as-built specification.
+
+Modern industrial and commercial buildings constructed to current standards typically have adequate structural capacity for a small VAWT installation, but this must be confirmed rather than assumed. For older buildings or structures where the original structural design information is not available, a structural survey is required before a rooftop installation can be designed.
+
+Ground-mounted installations on hardstanding or open land avoid the structural load question on the building but require their own foundation design. Foundation loads for small commercial VAWTs are well within the range routinely handled by in-situ concrete foundations, but the design must be specific to the installation location and the turbine model.`,
+      },
+      {
+        heading: "Planning context",
+        body: `Planning requirements vary by jurisdiction, installation type, and turbine scale. For many commercial sites in England, a single small turbine may qualify for permitted development rights — removing the need for a full planning application. Sites in conservation areas, national landscapes, or with specific planning constraints in the local development plan are subject to additional scrutiny.
+
+The key planning questions at the preliminary stage are: does the proposed installation fall within a permitted development right, or is a full application required? Are there any designated area restrictions that would prevent or significantly complicate consent? Are neighbouring dwellings close enough to trigger noise or visual impact considerations?
+
+A preliminary planning review by our engineering team takes around two to three hours using public data and identifies which consent route applies. This avoids investing in detailed engineering work before knowing whether planning consent is achievable.`,
+      },
+      {
+        heading: "Grid connection and energy consumption profile",
+        body: `A grid-tied installation needs a connection point capable of accepting the turbine's inverter output. For most commercial sites, this is straightforward — there is an existing grid connection with available capacity, and the inverter connects at the main distribution board or at a dedicated metering point. The distribution network operator's connection team can confirm the available capacity and the requirements for export metering.
+
+The energy consumption profile of the site determines how much of the turbine's output can be used directly on-site and how much will be exported. Direct consumption — using the generated electricity in the facility rather than exporting it — is financially more attractive in most markets because the avoided import price is higher than the export rate.
+
+Sites with continuous process loads — cold storage, compressed air, pumping, 24-hour manufacturing — are well suited to wind generation because they provide a consistent demand sink for the turbine's output at all hours. Sites with strongly intermittent or seasonal loads need more careful modelling of the consumption match.`,
+      },
+      {
+        heading: "What the next step involves",
+        body: `If your preliminary review of the five factors above suggests the site is worth pursuing — adequate wind resource, structural suitability likely, no obvious planning barriers, grid connection available, and consumption profile that matches generation — the next step is a GEO Wind Turbine site assessment.
+
+The site assessment covers a wind resource evaluation at the proposed installation location using validated data and site-specific adjustment factors, a structural review of the proposed mounting position, a planning pre-screening, a grid connection review, and an indicative energy yield and financial model. The output is a written site report that gives you a clear basis for a project decision — not a sales document.
+
+If the assessment identifies that the site is not well suited to a wind turbine installation, we will say so. If a different installation position on the same site would produce a materially better result, the report will identify it.
+
+To request a site assessment or discuss whether your site is worth assessing, use the enquiry form on the Contact page.`,
+      },
+    ],
+  },
 ];
