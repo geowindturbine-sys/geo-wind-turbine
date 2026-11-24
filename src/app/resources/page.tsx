@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ResourcesHero     from "./_components/ResourcesHero";
+import ResourcesArticles from "./_components/ResourcesArticles";
 import ResourcesFAQ      from "./_components/ResourcesFAQ";
 import ResourcesDownloads from "./_components/ResourcesDownloads";
 import ResourcesCTA      from "./_components/ResourcesCTA";
@@ -19,6 +20,7 @@ export default function ResourcesPage() {
   return (
     <main>
       <ResourcesHero />
+      <ResourcesArticles />
       <ResourcesFAQ />
       <ResourcesDownloads />
       <ResourcesCTA />
